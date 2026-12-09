@@ -1,0 +1,76 @@
+name: Bug 报告
+description: 报告连接、画面、文件传输或剪贴板的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请尽量填写完整，尤其是**日志**——大部分问题靠日志就能定位。
+
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: 客户端与服务端版本号（如 v1.2.3），或提交哈希
+      placeholder: "Client v1.2.3 / Server v1.2.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: 服务端系统
+      options:
+        - Windows 11
+        - Windows 10
+        - Windows 7
+        - Windows XP SP3
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题现象
+      description: 发生了什么？期望发生什么？
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 服务端 Start（AUTH = Approve）
+        2. 客户端 Scan → 连接
+        3. 拖拽一个 500MB 文件到画面
+        4. 画面卡住约 5 秒
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志
+      description: |
+        服务端 `Logs/` 与客户端 `Logs/` 下对应时间点的日志片段。
+        文件较长时只贴报错前后 30 行即可。
+      render: shell
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 截图 / 录屏 / 网络环境（同网段？经过 VPN？）
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索过已有 Issue，没有重复
+          required: true
+        - label: 我使用的是最新 Release 或 master 分支
+          required: true

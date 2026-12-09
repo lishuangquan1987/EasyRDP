@@ -1,0 +1,44 @@
+name: 功能需求
+description: 提出新功能或改进建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你在什么情况下需要这个功能？现在是怎么绕过去的？
+      placeholder: |
+        场景：需要把车间的 XP 机器画面投到办公室大屏上，
+        现在只能用商业远控软件，但厂区不允许连外网。
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的方案
+      description: 你希望它怎么工作？如果有替代方案也可以写出来。
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 所属模块
+      options:
+        - 会话与画面
+        - 认证与安全
+        - 连接管理与局域网发现
+        - 文件传输
+        - 剪贴板
+        - 服务端运维
+        - 安装包与自动更新
+        - 文档
+        - 其他
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索过已有 Issue，没有重复
+          required: true
