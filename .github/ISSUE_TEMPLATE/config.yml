@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 使用问题
+  - name: Troubleshooting guide / 排障文档
     url: https://github.com/lishuangquan1987/EasyRDP/blob/master/docs/EasyRDP-Troubleshooting.md
-    about: 连不上、画面卡、文件传不过去——先看排障文档
+    about: Cannot connect, video stutters, files will not transfer — start here / 连不上、画面卡、文件传不过去，先看这里
