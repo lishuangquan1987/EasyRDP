@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/cover.png" alt="EasyRDP — self-hosted Windows remote desktop" width="100%">
+<img src="docs/images/cover-en.png" alt="EasyRDP — self-hosted Windows remote desktop" width="100%">
 
 <h1>EasyRDP</h1>
 
@@ -114,11 +114,11 @@ EasyRDP/
 └── aly/                     # Submodule: auto-update (server + client SDK)
 ```
 
-<img src="docs/images/architecture.png" alt="EasyRDP architecture" width="100%">
+<img src="docs/images/architecture-en.png" alt="EasyRDP architecture" width="100%">
 
 Video, files and clipboard each get their own channel, so a file transfer yields to the screen instead of competing with it:
 
-<img src="docs/images/channels.png" alt="EasyRDP channels and ports" width="100%">
+<img src="docs/images/channels-en.png" alt="EasyRDP channels and ports" width="100%">
 
 ## Shortcuts
 
