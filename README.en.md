@@ -37,13 +37,17 @@ EasyRDP is a Windows remote desktop stack you can fully host yourself. It is bui
 
 <img src="docs/images/client-browse.png" alt="EasyRDP client: group tree, presence, recents, LAN discovery" width="900">
 
-| Client · connected session | Server · main window |
-|---|---|
-| <img src="docs/images/client-session.png" alt="EasyRDP client connected: status, FPS, codec and remote actions"> | <img src="docs/images/server-main.png" alt="EasyRDP server: listener settings, sessions, audit log"> |
+**Client · connected session**: status, FPS, codec and remote actions.
 
-| Groups and search | Server settings and status |
-|---|---|
-| <img src="docs/images/client-groups.png" alt="Group tree and search"> | <img src="docs/images/server-config.png" alt="Server listener settings and status"> |
+<img src="docs/images/client-session.png" alt="EasyRDP client connected: status, FPS, codec and remote actions" width="900">
+
+**Server · main window**: listener settings, sessions and audit log.
+
+<img src="docs/images/server-main.png" alt="EasyRDP server: listener settings, sessions, audit log" width="760">
+
+**Groups and search**　·　**Server listener settings and status**
+
+<img src="docs/images/client-groups.png" alt="Group tree and search" width="380"> <img src="docs/images/server-config.png" alt="Server listener settings and status" width="600">
 
 ## Features
 
