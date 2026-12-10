@@ -53,9 +53,13 @@ EasyRDP 是一套**可以完全自己部署**的 Windows 远程桌面方案。�
 
 <img src="docs/images/server-main.png" alt="EasyRDP 服务端：监听配置、会话列表、审计日志" width="760">
 
-**连接分组与搜索**　·　**服务端监听配置与运行状态**
+**连接分组与搜索**
 
-<img src="docs/images/client-groups.png" alt="连接分组与搜索" width="380"> <img src="docs/images/server-config.png" alt="服务端监听配置与运行状态" width="600">
+<img src="docs/images/client-groups.png" alt="连接分组与搜索" width="380">
+
+**服务端监听配置与运行状态**
+
+<img src="docs/images/server-config.png" alt="服务端监听配置与运行状态" width="600">
 
 ## 特性
 
